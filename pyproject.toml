@@ -3,7 +3,7 @@ requires = ["setuptools>=61", "wheel"]
 build-backend = "setuptools.build_meta"
 
 [project]
-name = "mcp-spotify-player"
+name = "iflow-mcp_vsaez-mcp-spotify-player"
 version = "0.1.0"
 description = "Control your Spotify music from Claude using the MCP protocol"
 readme = "README.md"
